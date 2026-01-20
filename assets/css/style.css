@@ -1,0 +1,50 @@
+
+body,html{
+margin:0;
+padding:0;
+overflow:hidden;
+background:#02020f;
+font-family:'Segoe UI',sans-serif;
+color:white;
+}
+canvas#galaxy{
+position:fixed;
+top:0;left:0;
+width:100%;height:100%;
+z-index:-3;
+}
+.moon{
+position:fixed;
+top:60px;right:80px;
+width:120px;height:120px;
+border-radius:50%;
+background:radial-gradient(circle,#fff,#dcdcff,#9aa0ff);
+box-shadow:0 0 40px #cfd3ff;
+animation:pulse 4s infinite;
+z-index:-1;
+}
+@keyframes pulse{
+0%,100%{box-shadow:0 0 40px #cfd3ff;}
+50%{box-shadow:0 0 70px #ffffff;}
+}
+.grid{
+display:grid;
+grid-template-columns:repeat(5,1fr);
+gap:12px;
+padding:40px;
+}
+.grid button{
+background:rgba(255,255,255,.1);
+border:1px solid rgba(255,255,255,.3);
+color:white;
+padding:14px;
+border-radius:16px;
+font-size:16px;
+cursor:pointer;
+backdrop-filter:blur(8px);
+transition:.3s;
+}
+.grid button:hover{
+transform:scale(1.08);
+background:rgba(255,255,255,.25);
+}
